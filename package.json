@@ -1,0 +1,27 @@
+{
+  "name": "@ankorstore/sigma-mcp",
+  "version": "0.0.2",
+  "description": "Sigma Computing MCP server for workbook browsing and data export (fork with export format fix)",
+  "type": "module",
+  "bin": "./dist/index.js",
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
